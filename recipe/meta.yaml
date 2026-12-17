@@ -1,13 +1,13 @@
 {% set name = "parsac" %}
-{% set version = "2.2.1" %}
+{% set version = "2.2.4" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 37e0bc68ab6146e6bc6e6c4453f9f09dece3dc7e78b1646584acfe78b3bc02b2
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 0ad1663e368ebca8d521312e106daed9b69f5881c73cf2939771cede9978f8e7
 
 build:
   noarch: python
