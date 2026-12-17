@@ -1,5 +1,5 @@
 {% set name = "parsac" %}
-{% set version = "2.2.4" %}
+{% set version = "2.2.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 0ad1663e368ebca8d521312e106daed9b69f5881c73cf2939771cede9978f8e7
+  sha256: 8f0aefd798ca44b2e029e5e9e0e4c823a56792ac200e337fc5051c60018414db
 
 build:
   noarch: python
